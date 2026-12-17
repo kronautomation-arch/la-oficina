@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-16T07:01:12.945073",
+  "last_updated": "2026-12-17T07:01:01.014475",
   "automations": [
     {
       "id": "campana-tenis",
@@ -623,9 +623,9 @@
       "name": "Claude Code News",
       "description": "Digest diario por Telegram: Claude Code + MCP + ecommerce AI",
       "icon": "🗞",
-      "status": "idle",
+      "status": "error",
       "schedule": "Diario 7:00 AM + /now on-demand",
-      "current_task": "Próxima ejecución mañana 7:00 AM",
+      "current_task": "⚠️ ConnectError: ",
       "total_tasks": 1657,
       "total_executions": 250,
       "history": [
@@ -1357,5 +1357,5 @@
       }
     }
   ],
-  "last_heartbeat": "2026-12-16T07:01:12.945073"
+  "last_heartbeat": "2026-12-17T07:01:01.014475"
 }
