@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-20T07:01:32.383500",
+  "last_updated": "2026-12-21T07:01:24.408843",
   "automations": [
     {
       "id": "campana-tenis",
@@ -626,9 +626,17 @@
       "status": "idle",
       "schedule": "Diario 7:00 AM + /now on-demand",
       "current_task": "Próxima ejecución mañana 7:00 AM",
-      "total_tasks": 1678,
-      "total_executions": 253,
+      "total_tasks": 1685,
+      "total_executions": 254,
       "history": [
+        {
+          "date": "2026-12-21",
+          "status": "success",
+          "tasks": 7,
+          "errors": 0,
+          "duration": "1m 17s",
+          "summary": "7 noticias enviadas (daily) — 77 items scanned"
+        },
         {
           "date": "2026-12-20",
           "status": "success",
@@ -1340,14 +1348,6 @@
           "errors": 0,
           "duration": "1m 39s",
           "summary": "7 noticias enviadas (daily) — 81 items scanned"
-        },
-        {
-          "date": "2026-09-20",
-          "status": "success",
-          "tasks": 7,
-          "errors": 0,
-          "duration": "1m 35s",
-          "summary": "7 noticias enviadas (daily) — 83 items scanned"
         }
       ],
       "metrics": {
@@ -1357,5 +1357,5 @@
       }
     }
   ],
-  "last_heartbeat": "2026-12-20T07:01:32.383500"
+  "last_heartbeat": "2026-12-21T07:01:24.408843"
 }
